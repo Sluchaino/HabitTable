@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HabbitTable.Application/HabbitTable.Application.csproj" Id="81579162-d258-4071-813c-67f45c7017a3" />
+  <Project Path="HabbitTable.Domain/HabbitTable.Domain.csproj" Id="fcea446c-defd-4475-bb86-9185dd8d4a1e" />
+  <Project Path="HabbitTable.Infrastructure/HabbitTable.Infrastructure.csproj" Id="5b5fd2ea-5a22-4e91-a0ec-a84ffbfaec4b" />
+  <Project Path="HabitTable.API/HabitTable.API.csproj" />
+</Solution>

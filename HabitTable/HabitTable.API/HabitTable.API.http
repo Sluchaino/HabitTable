@@ -1,0 +1,6 @@
+@HabitTable.API_HostAddress = http://localhost:5245
+
+GET {{HabitTable.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
